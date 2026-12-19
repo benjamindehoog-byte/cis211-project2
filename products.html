@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Services | Provenance Hospitality Consulting</title>
   <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
   <a href="#main-content">Skip to main content</a>
@@ -78,6 +79,22 @@
     </section>
     <!-- Later: add space for two useful student-written JavaScript features
          after the JavaScript lessons. Do not count the supplied form helper. -->
+    <section>
+      <h2>Consulting Cost Estimater</h2>
+        <p><em>These estimates are purely fictional for the sake of this project! Not a real company.</em></p>
+    <label for="estimate-service">Estimate service</label>
+    <select id="estimate-service" name="estimate-service" required>
+      <option value="">Select a service</option>
+      <option value="wineList">Wine List Development</option>
+      <option value="purchasing">Strategic Purchasing</option>
+      <option value="training">Staff Training and Education</option>
+      <option value="inventory">Cellar and Inventory Management</option>
+    </select>
+    <label for="estimate-hours">Number of consulting hours</label>
+    <input type="number" id="estimate-hours" name="estimate-hours" min="1" max="100" step="1" required> 
+    <button type="button" id="calculate-estimate">Calculate Estimate</button>
+    <p id="estimate-result" role="status"></p> 
+    </section>
   </main>
   <footer><p>Fictional student demonstration. No orders or messages are processed.</p></footer>
 </body>
