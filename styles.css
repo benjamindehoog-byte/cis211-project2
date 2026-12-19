@@ -1,0 +1,159 @@
+body {
+  background-color: #F5F1E8;
+  color: 	#252525;
+  font-family: Georgia, serif;
+  font-size: 16px;
+  line-height: 1.6;
+  margin: 0;
+}
+
+header {
+  background-color: #253D32;
+  color: 	#F5F1E8;
+  text-align: center;
+  padding: 32px 20px;
+}
+
+nav ul {
+  list-style: none;
+  display: 	flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 24px;
+  margin: 0;
+  padding: 0;
+}
+
+nav {
+  background-color: #252525;
+  padding: 12px 20px;
+}
+
+nav a {
+  color: #F5F1E8;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover, nav a:focus {
+  color: 	#A88B55;
+  text-decoration: underline;
+}
+
+nav a[aria-current="page"] {
+  color: #A88B55;
+  text-decoration: underline;
+}
+
+main {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 32px 20px;
+}
+
+section {
+  margin-bottom: 32px;
+}
+
+h2, h3 {
+  color: #253D32;
+}
+
+footer {
+  background-color: #253D32;
+  color: #F5F1E8;
+  text-align: center;
+  padding: 20px;
+  font-size: 14px;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 4px;
+}
+
+figure {
+  margin: 24px 0;
+}
+
+figcaption {
+  font-size: 14px;
+  font-style: italic;
+  margin-top: 8px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 20px 0;
+}
+
+th, td {
+  border: 1px solid #A88B55;
+  padding: 12px;
+  text-align: left;
+}
+
+th {
+  background-color: #253D32;
+  color: #F5F1E8;
+}
+
+fieldset {
+  border: 1px solid #A88B55;
+  padding: 20px;
+  border-radius: 4px;
+  min-width: 0;
+}
+
+label {
+  display: block;
+  font-weight: bold;
+  margin-top: 16px;
+}
+
+input, select, textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #A88B55;
+  border-radius: 4px;
+  font: inherit;
+  box-sizing: border-box;
+}
+
+button {
+  background-color: #253D32;
+  color: #F5F1E8;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 4px;
+  font: inherit;
+  cursor: pointer;
+  margin-top: 16px;
+}
+
+button:hover, button:focus {
+  background-color: #A88B55;
+  color: #252525;
+}
+  
+:focus-visible {
+  outline: 3px solid #A88B55;
+  outline-offset: 3px;
+}
+
+@media (max-width: 600px) {
+  header {
+    padding: 20px 12px;
+  }
+
+  nav ul {
+    gap: 12px;
+  }
+
+  main {
+    padding: 20px 12px;
+  }
+}
