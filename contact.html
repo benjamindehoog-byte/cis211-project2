@@ -3,29 +3,51 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>TODO: Contact | Your business</title>
+  <title>Contact | Provenance Hospitality Consulting</title>
   <script src="assets/form-demo.js" defer></script>
 </head>
 <body>
   <a href="#main-content">Skip to main content</a>
   <header>
-    <p>TODO: Your fictional business name</p>
-    <h1>TODO: A meaningful contact page heading</h1>
+    <p>Provenance Hospitality Consulting</p>
+    <h1>Comprehensive Beverage Program Consulting</h1>
   </header>
-  <!-- TODO: Replace each # below with the correct relative HTML filename. -->
+ 
   <nav aria-label="Main navigation">
     <ul>
-      <li><a href="#">Home</a></li>
-      <li><a href="#">Products</a></li>
-      <li><a href="#">About</a></li>
-      <li><a href="#">Contact</a></li>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="products.html">Services</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html" aria-current="page">Contact</a></li>
     </ul>
   </nav>
   <main id="main-content">
     <section>
-      <h2>TODO: Fictional opening hours</h2>
-      <!-- TODO: Add a table with a caption, appropriate th headings,
-           and at least 3 body rows. -->
+      <h2>Consulting Hours</h2>
+      
+      <table>
+        <caption>Fictional weekly scheudle</caption>
+        <thead>
+          <tr>
+            <th scope="col">Day</th>
+            <th scope="col">Hours</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Monday-Friday</td>
+            <td>9:00 a.m.-6:00 p.m.</td>
+          </tr>
+          <tr>
+            <td>Saturday</td>
+            <td>By appointment</td>
+          </tr>
+          <tr>
+            <td>Sunday</td>
+            <td>Closed</td>
+          </tr>
+        </tbody>
+      </table>
     </section>
     <section aria-labelledby="contact-title">
       <h2 id="contact-title">Practice a customer inquiry</h2>
@@ -34,11 +56,22 @@
       <form id="contact-demo" aria-describedby="demo-note">
         <fieldset id="demo-fields" disabled>
           <legend>Your sample inquiry</legend>
-          <!-- TODO: Inside this fieldset add four required, labeled controls:
-               name (text), email (email), topic (select with blank first option
-               and at least 3 real choices), and message (textarea, minlength 10).
-               Each control needs a unique id and a name attribute.
-               Add a button with type="submit" and the text "Check demo form". -->
+         
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" required>
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required>
+          <label for="topic">Topic</label>
+          <select id="topic" name="topic" required>
+            <option value="">Select a service</option>
+            <option value="wine-list">Wine List Development</option>
+            <option value="purchasing">Strategic Purchasing</option>
+            <option value="training">Staff Training and Education</option>
+            <option value="inventory">Cellar and Inventory Management</option>
+          </select>
+          <label for="message">Message</label>
+          <textarea id="message" name="message" minlength="10" required></textarea>
+          <button type="submit">Check demo form</button>
         </fieldset>
       </form>
       <p id="demo-status" role="status">Demo only. Use fictional information.</p>
