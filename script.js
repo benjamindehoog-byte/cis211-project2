@@ -33,3 +33,23 @@ function clearEstimate() {
 }
   serviceSelect.addEventListener("change", clearEstimate);
   hoursInput.addEventListener("input", clearEstimate);
+
+const detailsButtons = document.querySelectorAll("button[aria-controls");
+
+function toggleDetails(event) {
+  const button = event.currentTarget;
+  const detailsId = button.getAttribute("aria-controls");
+  const details = document.getElementById(detailsId);
+  details.hidden = !details.hidden;
+    if (details.hidden) {
+      button.textContent = "View details";
+      button.setAttribute("aria-expanded", "false");
+  } else {
+      button.textContent = "Hide details";
+      button.setAttribute("aria-expanded", "true");
+  }
+}
+
+for (const button of detailsButtons) {
+  button.addEventListener("click", toggleDetails);
+}
