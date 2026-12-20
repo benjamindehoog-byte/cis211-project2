@@ -157,3 +157,22 @@ button:hover, button:focus {
     padding: 20px 12px;
   }
 }
+
+.hero-image {
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+    object-position: center;
+}
+
+main ol li {
+    margin-bottom: 12px;
+}
+
+main a {
+  color: #253D32;
+  font-weight: bold;
+}
+main a:hover {
+  color: #80652F;
+}
